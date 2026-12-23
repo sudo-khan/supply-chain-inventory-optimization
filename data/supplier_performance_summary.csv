@@ -1,0 +1,7 @@
+supplier_id,supplier_name,country,promised_lead_days,total_pos,obs_lead_mean,obs_lead_std,otif_pct,avg_delay_days
+103,Heartland Industrial Co,USA,5,363,5.39,1.02,34.99,0.39
+101,Apex Precision Mfg,Germany,10,523,10.61,1.35,29.06,0.61
+106,Nordic MedSupply AB,Sweden,12,416,12.85,1.72,23.8,0.85
+105,Monterrey Logistics Mfg,Mexico,8,989,9.29,2.07,9.81,1.29
+104,Shenzhen MicroTech Ltd,China,16,545,21.13,5.11,0.55,5.13
+102,Pacific Rim Components,Vietnam,18,445,22.78,5.77,0.0,4.78

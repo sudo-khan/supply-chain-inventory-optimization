@@ -1,0 +1,26 @@
+sku_id,sku_code,category,supplier_id,unit_cost_usd,unit_price_usd,annual_holding_rate,service_level_target,base_daily_demand
+1001,ELE-01,Electronics,102,231.25,347.49,0.24,0.97,29.7
+1002,ELE-02,Electronics,104,130.62,213.2,0.24,0.97,31.4
+1003,ELE-03,Electronics,104,141.44,232.5,0.24,0.97,18.5
+1004,ELE-04,Electronics,104,190.54,291.21,0.24,0.97,14.6
+1005,ELE-05,Electronics,102,223.69,347.15,0.24,0.97,21.8
+1006,IND-01,Industrial Parts,101,119.98,173.9,0.2,0.95,18.1
+1007,IND-02,Industrial Parts,101,87.66,121.94,0.2,0.95,14.0
+1008,IND-03,Industrial Parts,103,139.09,210.51,0.2,0.95,17.5
+1009,IND-04,Industrial Parts,103,156.53,242.32,0.2,0.95,13.9
+1010,IND-05,Industrial Parts,103,154.93,238.15,0.2,0.95,15.9
+1011,MED-01,Medical Supplies,106,130.49,207.45,0.22,0.99,26.4
+1012,MED-02,Medical Supplies,101,119.72,188.53,0.22,0.99,13.5
+1013,MED-03,Medical Supplies,106,133.81,202.3,0.22,0.99,13.5
+1014,MED-04,Medical Supplies,106,92.37,151.37,0.22,0.99,14.9
+1015,MED-05,Medical Supplies,101,145.26,234.26,0.22,0.99,27.5
+1016,HOM-01,Home & Kitchen,105,70.8,105.57,0.26,0.92,38.0
+1017,HOM-02,Home & Kitchen,105,83.76,125.23,0.26,0.92,45.4
+1018,HOM-03,Home & Kitchen,105,64.54,96.04,0.26,0.92,21.7
+1019,HOM-04,Home & Kitchen,105,30.49,53.92,0.26,0.92,41.9
+1020,HOM-05,Home & Kitchen,102,62.92,99.04,0.26,0.92,34.8
+1021,APP-01,Apparel,105,40.65,82.44,0.3,0.9,38.1
+1022,APP-02,Apparel,104,34.86,70.29,0.3,0.9,50.4
+1023,APP-03,Apparel,105,64.62,109.99,0.3,0.9,51.0
+1024,APP-04,Apparel,105,41.94,77.33,0.3,0.9,26.8
+1025,APP-05,Apparel,105,59.41,111.21,0.3,0.9,27.3

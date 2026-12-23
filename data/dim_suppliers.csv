@@ -1,0 +1,7 @@
+supplier_id,supplier_name,country,promised_lead_days,actual_lead_mean,actual_lead_std,fill_rate_base,freight_per_unit_usd
+101,Apex Precision Mfg,Germany,10,10.6,1.4,0.985,3.4
+102,Pacific Rim Components,Vietnam,18,22.4,5.2,0.92,2.1
+103,Heartland Industrial Co,USA,5,5.4,0.9,0.99,1.85
+104,Shenzhen MicroTech Ltd,China,16,20.8,4.8,0.935,2.3
+105,Monterrey Logistics Mfg,Mexico,8,9.3,2.1,0.965,2.05
+106,Nordic MedSupply AB,Sweden,12,12.8,1.7,0.98,4.1

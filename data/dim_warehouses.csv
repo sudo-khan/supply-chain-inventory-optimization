@@ -1,0 +1,5 @@
+warehouse_id,warehouse_code,region,storage_capacity_units,holding_cost_mult
+1,WH-NE,Northeast,65000,1.15
+2,WH-MW,Midwest,55000,0.95
+3,WH-SO,South,60000,1.0
+4,WH-WE,West,70000,1.2

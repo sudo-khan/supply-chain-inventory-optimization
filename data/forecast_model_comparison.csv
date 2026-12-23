@@ -1,0 +1,4 @@
+model,mae,rmse,mape_pct
+HistGradientBoosting,5.275,7.244,19.52
+Ridge Regression,5.651,7.6,22.03
+Seasonal Naive (Lag-7),6.665,9.016,24.88
